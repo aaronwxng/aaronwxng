@@ -1,6 +1,6 @@
 ## Hi, I'm Aaron
 
-I study Computer Engineering at the University of Waterloo and enjoy building software that combines practical engineering with thoughtful product design.
+I study Computer Science at the University of Waterloo and enjoy building software that combines practical engineering with thoughtful product design.
 
 ### What I'm working on
 - Full-stack web development
