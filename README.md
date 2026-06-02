@@ -3,7 +3,6 @@
 **CS @ University of Waterloo** · Honours Co-op · Class of 2030
 
 [![LinkedIn](https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aaron-wang-uw/)
-[![Email](https://img.shields.io/badge/EMAIL-CONTACT_ME-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:aaron.wang0217@gmail.com)
 
 ---
 
@@ -52,4 +51,5 @@
 
 ## let's connect
 
-[![LinkedIn](https://img.shields.io/badge/CONNECT_ON_LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aaron-wang-uw/)
+- aaron.wang0217@gmail.com
+- a564wang@uwaterloo.ca
