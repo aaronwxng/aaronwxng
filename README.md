@@ -2,22 +2,32 @@
 
 **CS @ University of Waterloo** · Honours Co-op · Class of 2030
 
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aaron-wang-uw/)
+<p>
+  <a href="https://www.linkedin.com/in/aaron-wang-uw/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
+  </a>
+  <a href="https://www.instagram.com/aaronwxng_/">
+    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram">
+  </a>
+  <a href="https://open.spotify.com/user/8f08xwhje1r8e9sjc4q0bi2nr">
+    <img src="https://img.shields.io/badge/Spotify-1DB954?style=for-the-badge&logo=spotify&logoColor=white" alt="Spotify">
+  </a>
+</p>
 
 ---
 
 ## what i'm working on
 
-- building full-stack projects with clean, thoughtful user experiences  
-- exploring software engineering, AI/ML, and product-focused development  
-- learning how to write better code, design better systems, and ship faster  
+- building full-stack projects with clean, thoughtful user experiences
+- exploring software engineering, AI/ML, and product-focused development
+- learning how to write better code, design better systems, and ship faster
 
 ---
 
 ## highlights
 
-- 🛠️ developer at **UW Blueprint**, contributing to **Food4Kids** by building software for nonprofit impact  
-- 🌍 Program Intern at **Toronto Centre**, contributing to financial security and capacity-building in **ODA countries**
+- 🛠️ developer at **UW Blueprint**, building software for **Food4Kids** and supporting nonprofit impact
+- 🌍 Program Intern at **Toronto Centre**, contributing to digital systems that support financial-sector capacity building in ODA-eligible countries
 
 ---
 
@@ -38,7 +48,7 @@
 ![Next.js](https://img.shields.io/badge/NEXT.JS-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
 ![Node.js](https://img.shields.io/badge/NODE.JS-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FASTAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![Tailwind](https://img.shields.io/badge/TAILWIND-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/TAILWIND_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
 
 ### tools
 
@@ -51,5 +61,5 @@
 
 ## let's connect
 
-- aaron.wang0217@gmail.com
-- a564wang@uwaterloo.ca
+📧 **Personal:** aaron.wang0217@gmail.com  
+🎓 **University:** a564wang@uwaterloo.ca
