@@ -1,6 +1,6 @@
 # hi, i'm aaron 👋
 
-**CS @ University of Waterloo** · Honours Co-op · Class of 2030
+**CS @ University of Waterloo** · Honours Co-op · Class of 2030 
 
 <p>
   <a href="https://www.linkedin.com/in/aaron-wang-uw/">
