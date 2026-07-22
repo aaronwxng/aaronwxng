@@ -1,5 +1,5 @@
 # hi, i'm aaron 👋
-
+ 
 **CS @ University of Waterloo** · Honours Co-op · Class of 2030 
 
 <p>
