@@ -26,7 +26,7 @@
 
 ## highlights
 
-- 🛠️ developer at **UW Blueprint**, building software for **Food4Kids** and supporting nonprofit impact
+- 🛠️ developer at **UW Blueprint**, building software for **Food4Kids** to streamline operations supporting nonprofit impact
 - 🌍 Program Intern at **Toronto Centre**, contributing to digital systems that support financial-sector capacity building in ODA-eligible countries
 
 ---
