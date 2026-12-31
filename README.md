@@ -9,9 +9,6 @@
   <a href="https://www.instagram.com/aaronwxng_/">
     <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram">
   </a>
-  <a href="https://open.spotify.com/user/8f08xwhje1r8e9sjc4q0bi2nr">
-    <img src="https://img.shields.io/badge/Spotify-1DB954?style=for-the-badge&logo=spotify&logoColor=white" alt="Spotify">
-  </a>
 </p>
 
 --- 
